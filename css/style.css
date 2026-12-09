@@ -1,0 +1,19 @@
+body {
+	background: #f4f3e7;
+	font-size:16px;
+#header-nav {
+	background-color:#4169e1;
+	border-radius: 0;
+	border: 0;
+}
+
+#logo-img{
+	background:url('../images/restaurant-logo.png') no-repeat;
+	height: 150px;
+	width: 150px;
+	margin: 10px 15px 10px 0;
+
+}
+
+
+}

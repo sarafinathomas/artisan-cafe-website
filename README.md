@@ -4,7 +4,7 @@ A cafe bistro website concept built to practice HTML and CSS. The cafe serves so
 
 This is a learning project, not a live business. Hours, address and menu details are placeholders.
 
-Live site: https://sarafinathomas.github.io/artisan-cafe-concept
+Live site: https://sarafinathomas.github.io/artisan-cafe-website
 
 Pages
 index.html: home page
