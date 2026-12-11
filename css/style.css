@@ -9,10 +9,10 @@ body {
 }
 
 #logo-img{
-	background:url('../images/restaurant-logo.png') no-repeat;
-	height:150px;
-	width: auto;
-	
+	background:url('../images/restaurant-logo.png') no-repeat center;
+	height:100px;
+	width: 100px;
+	background-size: contain;
 
 }
 
