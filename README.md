@@ -11,7 +11,7 @@ index.html: home page
 menu.html: food and drinks menu
 Built with
 HTML
-CSS
+CSS and bootstrap
 Designed in Penpot
 About me
 
