@@ -10,11 +10,26 @@ body {
 
 #logo-img{
 	background:url('../images/restaurant-logo.png') no-repeat;
-	height:100px;
-	width: 100px;
+	height:120px;
+	width: 120px;
 	background-size: contain;
 	display: inline-block;
 	vertical-align: middle;
 
 }
 
+
+ .navbar-brand h1 {	 /*restaurant name*/
+ 	font-family: aboreto;
+ 	font-size: 1.5em;
+ 	font-weight: 400;
+ 	color: #d9d6d2;
+ 	font-style: normal;
+ 	text-align: center;
+ }
+.nav-item {
+	color:#d9d6d2;
+	font-family: work sans; 
+	font-weight: 200;
+	text-decoration: none;
+}
