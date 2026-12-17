@@ -2,6 +2,48 @@ body {
 	background: #f4f3e7;
 	font-size:16px;
 }
+
+@media (min-width: 768px) {
+
+	/*desktop styling*/
+	#header-nav .container-fluid {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+
+}
+
+.navbar-brand h1 {
+	margin-right: 0; 
+}
+
+.navbar-brand h1 {
+	margin-bottom: 0;
+}
+.navbar-collapse {
+	justify-content: center;
+	width: 100%;
+
+}
+.navbar-nav{
+	flex-direction: row;
+	gap: 25px;
+
+}
+.nav-item a{
+	text-align: center;
+	margin-top: 80px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-evenly;
+}
+
+.nav-item a:hover{
+	background: #f4f3e7;
+	opacity: .25;
+}
+}
+
 #header-nav {
 	background-color:#17213b;
 	border-radius: 0;
@@ -26,6 +68,7 @@ body {
  	color: #d9d6d2;
  	font-style: normal;
  	text-align: center;
+
  }
 .nav-item {
 	color:#d9d6d2;
