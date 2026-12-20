@@ -30,17 +30,14 @@ body {
 }
 .nav-item a{
 	text-align: center;
-	margin-top: 80px;
-	flex-direction: row-reverse;
 	justify-content: space-evenly;
+}
 }
 
 .nav-item a:hover{
-	background: #f4f3e7;
-	opacity: .25;
+	background: #212e4f;
+	border-radius: 4px;
 }
-}
-
 
 #header-nav {
 	background-color:#17213b;
@@ -50,8 +47,8 @@ body {
 
 #logo-img{
 	background:url('../images/restaurant-logo.png') no-repeat;
-	height:120px;
-	width: 120px;
+	height:110px;
+	width: 110px;
 	background-size: contain;
 	display: inline-block;
 	vertical-align: middle;
