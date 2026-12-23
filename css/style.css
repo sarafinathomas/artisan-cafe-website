@@ -71,3 +71,9 @@ body {
 	font-weight: 200;
 	text-decoration: none;
 }
+#hero-img {
+	display: flex;
+	justify-content: center;
+	
+
+}
