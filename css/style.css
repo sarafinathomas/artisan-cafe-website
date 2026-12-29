@@ -74,6 +74,8 @@ body {
 #hero-img {
 	display: flex;
 	justify-content: center;
+	background-size: inherit;
+
 	
 
 }
